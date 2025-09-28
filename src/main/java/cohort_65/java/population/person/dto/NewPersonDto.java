@@ -1,5 +1,4 @@
 package cohort_65.java.population.person.dto;
-import cohort_65.java.population.person.model.Address;
 import lombok.Data;
 
 import java.time.LocalDate;
@@ -8,5 +7,5 @@ import java.time.LocalDate;
 public class NewPersonDto {
     String name;
     LocalDate birthDate;
-    Address address;
+    AddressDto address;
 }

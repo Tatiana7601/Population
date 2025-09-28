@@ -8,5 +8,14 @@ import lombok.Data;
 public class Address {
     String street;
     String city;
-    String zipCode;
+    int building;
+
+    protected Address() {
+    }
+
+    public Address(String city, String street, int building) {
+        this.city = city;
+        this.street = street;
+        this.building = building;
+    }
 }

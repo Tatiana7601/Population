@@ -6,5 +6,7 @@ import lombok.Data;
 public class AddressDto {
     String city;
     String street;
-    String building;
-}
+    int building;
+
+    }
+

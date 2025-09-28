@@ -5,6 +5,8 @@ import lombok.Data;
 
 
 import java.time.LocalDate;
+import java.time.Period;
+
 @Data
 @Entity
 public class Person {
@@ -22,6 +24,9 @@ public class Person {
         this.name = name;
         this.birthDate = birthDate;
         this.address = address;
+    }
+    public int getAge(){
+        return Period.between(this.birthDate, LocalDate.now()).getYears();
     }
 
 
